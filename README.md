@@ -5,20 +5,21 @@
  | |_| | |___|  _|                . Advisor: ... Commercial Advisor @ Walton & Hersham FC
  |____/|_____|_|                  . Location: .. United Kingdom (British & Irish Passports)
                                   ---------------------------------------------
-                                  . Focus: ..... Branding, Global Partnerships & Revenue Diversification
-                                  . Track Record: 30+ Club Deals | KPMG Data Background | MSc MBA
-                                  . Tech Stack: . Claude, Python, Salesforce, HubSpot, Apollo
+                                  . Focus: ..... Sponsorship Rights, Licensing & Brand/IP Governance
+                                  . Track Record: 30+ Club Deals | 2/3 Renewal Rate | Data Background | MSc MBA
+                                  . Tech Stack: . Salesforce, HubSpot, Apollo, Power BI, Tableau, Claude
                                   ---------------------------------------------
                                   . LinkedIn: .. https://linkedin.com/in/dlfindlay
 ```
 
 ## 👋 About Me
 
-Commercial Growth & Marketing Manager with **7+ years of experience** developing brands and expanding high-value revenue pipelines across global sports properties, performance tech, and federations.
+Commercial and Partnerships professional with 8+ years delivering sponsor rights, licensing compliance and account growth across global sports properties, performance tech, and federations.
 
-* **Head of Growth @ A-Champs & Goal Station:** Leading international commercial expansion, B2B rights sales, and acquisition integration. Closed deals with **30+ elite football clubs and national associations** globally.
-* **Commercial Advisor @ Walton & Hersham FC:** Advising on commercial strategy, sponsorship growth, and revenue diversification.
-* **Data & Analytics Background:** Ex-**KPMG** Data Analyst and **NatWest** Customer Insight Analyst, combining rigorous data analysis with sports growth execution.
+Head of Growth @ A-Champs & Goal Station: Closed deals with 30+ elite football clubs, universities and national associations globally — around two-thirds renewed into a second term. Managed a €1.5M+ HubSpot pipeline and reported commercial performance to the board.
+PPC & Brand Manager @ BVGroup: Approved campaign assets against governing body, rights holder and brand compliance rules — trademark usage, co-branding restrictions and licensing sign-off — across Betano, Parimatch, Heart Bingo and BetVictor, including Euro 2025 and a boxing partnership programme.
+Commercial Advisor @ Walton & Hersham FC: Pricing, packaging and selling club sponsorship inventory — matchday, shirt and perimeter rights — at club commercial level.
+Data & Analytics Background: Ex-KPMG Data Analyst and ex-RBS Customer Insight Analyst, bringing a reporting-first discipline to partner account management.
 
 I bridge traditional sports management with AI-native execution—building custom scrapers, prompt engines, and pipeline automation tools to accelerate international expansion and maximise partner ROI.
 
@@ -49,4 +50,4 @@ I bridge traditional sports management with AI-native execution—building custo
 
 * 💼 **Roles:** Head of Growth @ [A-Champs](https://a-champs.com) & [Goal Station](https://goal-station.com) | Commercial Advisor @ [Walton & Hersham FC](https://waltonhershamfc.com)
 * 🤝 **Connect:** [LinkedIn Profile](https://linkedin.com/in/dlfindlay)
-* 🎯 **Core Skills:** Partnerships, Sales, Marketing, Rights Management, Data Analytics, Senior Stakeholder Diplomacy, CRM
+* 🎯 **Core Skills:** Sponsorship Rights Delivery, Licensing & Brand/IP Governance, Account Management & Renewals, Stakeholder Management, Commercial Negotiation, CRM & Reporting
